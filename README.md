@@ -2,30 +2,33 @@
 
 - 💻 **Full-Stack Web Developer & Aspiring AI Engineer**
 - 🌱 Currently learning **Python & Artificial Intelligence**
-- 🔭 Building end-to-end web applications using **MERN Stack** (MongoDB, Express, React, Node.js)
+- 🔭 Building end-to-end web applications using **MERN Stack** (`MongoDB` • `Express.js` • `React` • `Node.js`)
 - 🚀 Combining **AI & Full-Stack Development** to create smart web apps
+
+---
+
+### 🗂️ Featured Projects
+
+> 📁 **Project Name Here**
+> A short description of what your web application does.
+> - **Tech Stack:** `React` `Tailwind CSS` `Node.js` `MongoDB`
+> - 🔗 [View Repository](https://github.com)
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### 🤖 AI & Programming
-![Python](https://shields.io)
-
-#### 🎨 Frontend Development
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![React](https://shields.io)
-
-#### ⚙️ Backend & Database
-![NodeJS](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![Mongoose](https://shields.io)
+| Category | Technologies & Tools |
+| :--- | :--- |
+| 🤖 **AI & Programming** | `Python` |
+| 🎨 **Frontend Development** | `HTML5` `CSS3` `JavaScript` `React` `Tailwind CSS` |
+| ⚙️ **Backend & Database** | `Node.js` `Express.js` `MongoDB` `Mongoose` |
+| 🧰 **Tools & Platforms** | `Git` `GitHub` `VS Code` |
 
 ---
 
-### 📊 My GitHub Stats
+### 📊 Profile Highlights
 
-![Kalpna's GitHub Stats](https://vercel.app)
+- 🏆 **Focus:** Full-Stack Web Apps & AI Integration
+- 💡 **Open to:** Collaborating on MERN Stack and Python AI projects
+- 📫 **GitHub:** [@kalpna123456](https://github.com)
